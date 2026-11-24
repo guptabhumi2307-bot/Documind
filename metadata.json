@@ -1,0 +1,8 @@
+{
+  "name": "DocuMind",
+  "description": "Document Q&A using RAG with Python, ChromaDB, Sentence-Transformers, and LLM telemetry tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
